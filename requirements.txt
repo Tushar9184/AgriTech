@@ -1,0 +1,9 @@
+tensortflow
+keras
+numpy
+pandas
+matplotlib
+scikit-learn
+seaborn
+jupyterlab
+notebook
